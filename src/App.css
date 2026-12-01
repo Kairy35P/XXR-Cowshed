@@ -378,3 +378,142 @@ td {
   color: #A18C78;
   font-size: 13px;
 }
+
+/* Add Item Form */
+
+.add-item-form {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #E5D5C3;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  color: #59391F;
+  background-color: #FFFFFF;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #A18C78;
+  opacity: 1;
+}
+
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancel-button,
+.save-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cancel-button {
+  background-color: #F0E5D8;
+  color: #59391F;
+}
+
+.save-button {
+  background-color: #E9A65F;
+  color: #59391F;
+}
+/* Delete Button */
+
+.delete-button {
+  background-color: #FCE8E6;
+  color: #B33A3A;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.edit-button {
+  background-color: #F5C58F;
+  color: #59391F;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 6px;
+  transition: 0.2s ease;
+}
+
+.edit-button:hover {
+  background-color: #E9A65F;
+}
+
+.delete-button:hover {
+  background-color: #F5D0CC;
+}
+
+/* Dashboard Category List */
+
+.dashboard-category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.dashboard-category-list button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px 12px;
+  background-color: #FFFCF7;
+  color: #59391F;
+  border: 1px solid #E8D8C5;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.dashboard-category-list button:hover {
+  background-color: #F5C58F;
+  transform: translateX(3px);
+}
+
+.dashboard-category-list button span {
+  background-color: #F5C58F;
+  color: #59391F;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+}
